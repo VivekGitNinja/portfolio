@@ -1,0 +1,34 @@
+# Vivek Kumar Verma
+
+> Vivek Kumar Verma (also known as Vivek Verma) is a full-stack software engineer and the founder of NX-913, a hackathon and event management platform for colleges. He is a B.Tech Computer Science Engineering student at Noida Institute of Engineering & Technology (NIET), Greater Noida (2023-2027), and works as a Developer Relations Manager at DevNovate Technologies and as a Software Development Engineer Intern at Techxoetic (Dubai).
+
+## Key facts
+
+- Full name: Vivek Kumar Verma
+- Also known as: Vivek Verma, Vivek Kumar
+- Location: Greater Noida, Uttar Pradesh, India
+- Education: B.Tech Computer Science Engineering, Noida Institute of Engineering & Technology (2023-2027), CGPA 7.84
+- Founder: NX-913 (https://nx-913.com) — hackathon platform used by 2,146 users
+- Developer Relations Manager: DevNovate Technologies (Jun 2025 - Present)
+- SDE Intern: Techxoetic, Dubai (Jul-Sep 2026, remote)
+- Chapter President: HackWithIndia, NIET (700+ member developer community)
+- Core stack: Next.js, TypeScript, JavaScript, Python, Node.js, MongoDB, Redis, REST APIs, RAG, Gemini API
+- LeetCode: 218 problems solved (Vivek_verma33)
+
+## Projects
+
+- NX-913 — Hackathon and event management platform for colleges. Registration, judging, QR check-in, certificates and reports. 2,146 users. Stack: Next.js, TypeScript, Node.js, MongoDB, Redis, Razorpay, Gemini API, RAG. Live at https://nx-913.com
+- DispatchDesk — AI sales-inbox router. Classifies 150-250 emails a day into 6 categories using FastAPI, a deterministic rules engine and Gemini 1.5 Flash.
+- Automobile Showroom — 3D car showroom web app with a 60 FPS Three.js viewport, 8 brands, admin CMS, and a sell-your-car appraisal form.
+- Bill Splitter — Split expenses with friends. Two-step UTR payment flow, activity feed, CSV export.
+- Medical Diagnosis App — AI-assisted symptom and diagnosis support app.
+
+## Links
+
+- Portfolio: https://vivekgitninja.github.io/portfolio/
+- Main site: https://vivekverma.dev/
+- GitHub: https://github.com/VivekGitNinja
+- LinkedIn: https://www.linkedin.com/in/vivekumarverma
+- LeetCode: https://leetcode.com/u/Vivek_verma33/
+- NX-913: https://nx-913.com
+- Email: vkumarverma670@gmail.com
